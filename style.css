@@ -1,0 +1,45 @@
+body{
+    background-color: #cfffff;
+}
+
+#powitanie{
+    background-color: rgb(189, 255, 183);
+    color: azure;
+    font-size: medium;
+}
+#minecraft:hover{
+    color:white;
+    background-color: rgb(196, 255, 169);
+    
+}
+.zdjecia{
+    width: 200px;
+    height: 150px;
+}    
+.zdjecia:hover{
+    width: 400px;
+    height: 300px;
+    transition-duration: 1s;
+    margin-left: 100px;
+}
+.tekst:hover{
+    font-size: 20px;
+    transition-duration: 1s;
+    
+}
+#zdjeciafs:hover{
+    rotate: 600deg;
+    transition-duration: 3s;
+}
+#nawigacja{
+    width: 1000px;
+    height: 50px;
+    background-color: rgb(184, 222, 255);
+    font-size: 30px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 25px;
+}
+    
+
+    
